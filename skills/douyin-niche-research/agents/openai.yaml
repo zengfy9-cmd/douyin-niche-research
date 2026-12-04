@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音赛道调研"
+  short_description: "通过抖音官方工具找对标、拆爆款、从评论挖选题"
+  default_prompt: "用 $douyin-niche-research 帮我看看抖音的 AI 编程赛道。"
